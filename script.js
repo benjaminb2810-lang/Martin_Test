@@ -16,6 +16,14 @@ function summeBerechnen() {
   $("#summe").textContent = preis ? euro(preis * Number($("#anzahl").value)) : "auf Anfrage";
 }
 
+const video = $("#video");
+function zeigeVideo() {
+  video.hidden = false;
+  $("#videoHinweis").hidden = true;
+}
+video.addEventListener("loadedmetadata", zeigeVideo);
+if (video.readyState > 0) zeigeVideo();
+
 async function ladeDaten() {
   try {
     config = await (await fetch("daten.json")).json();
@@ -33,11 +41,7 @@ async function ladeDaten() {
   }
   $("#anschrift").innerText = firma.anschrift.join("\n");
   for (const k of ["telefon", "email", "register"]) $("#" + k).textContent = firma[k];
-  if (produkt.video) {
-    const video = $("#video");
-    video.onloadedmetadata = () => { video.hidden = false; $("#videoHinweis").hidden = true; };
-    video.src = produkt.video;
-  }
+  if (produkt.video && video.getAttribute("src") !== produkt.video) video.src = produkt.video;
   summeBerechnen();
 }
 

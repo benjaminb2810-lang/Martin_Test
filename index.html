@@ -25,7 +25,7 @@
       <p><span data-name>NebuMed</span> verwandelt NaCl-Lösung in feine Tröpfchen, die Sie einatmen können.</p>
       <a class="btn" href="#produkt">So funktioniert es</a>
     </div>
-    <div class="mist" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><div class="device"></div></div>
+    <canvas id="modell" tabindex="0" role="img" aria-label="3D-Modell des Geräts, mit Maus, Finger oder Pfeiltasten drehbar"></canvas>
   </section>
 
   <section id="produkt" class="view">
@@ -39,8 +39,8 @@
     </ol>
     <h2>Technische Daten</h2>
     <dl id="daten"></dl>
-    <h2>Video</h2>
-    <video id="video" controls preload="metadata" hidden></video>
+    <h2 id="videoTitel">Video</h2>
+    <video id="video" src="video.mp4" controls playsinline preload="metadata" hidden></video>
     <p id="videoHinweis" class="box">Das Produktvideo folgt in Kürze.</p>
     <p class="box">Bitte lesen Sie vor der Anwendung die Gebrauchsanweisung. Fragen Sie bei Beschwerden oder Vorerkrankungen Ihre Ärztin, Ihren Arzt oder die Apotheke.</p>
   </section>
@@ -86,5 +86,7 @@
 </main>
 <footer><a href="#impressum">Impressum</a></footer>
 <script src="script.js"></script>
+<script src="modell.js"></script>
+<script src="viewer.js"></script>
 </body>
 </html>
