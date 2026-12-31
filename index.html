@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NebuMed – Feiner Solenebel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#start" data-name>NebuMed</a>
+  <nav>
+    <a href="#start">Start</a>
+    <a href="#produkt">Produkt</a>
+    <a href="#fragen">Fragen</a>
+    <a href="#impressum">Impressum</a>
+    <a class="btn" href="index.html#bestellen" target="_blank" rel="noopener">Bestellen</a>
+  </nav>
+</header>
+
+<main>
+  <section id="start" class="view hero">
+    <div>
+      <h1>Kochsalzlösung als feiner Nebel</h1>
+      <p><span data-name>NebuMed</span> verwandelt NaCl-Lösung in feine Tröpfchen, die Sie einatmen können.</p>
+      <a class="btn" href="#produkt">So funktioniert es</a>
+    </div>
+    <div class="mist" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><div class="device"></div></div>
+  </section>
+
+  <section id="produkt" class="view">
+    <h1>Das Produkt</h1>
+    <p>Das Gerät zerstäubt Natriumchlorid-Lösung zu einem Aerosol. Anders als beim Verdampfen durch Hitze gelangt dabei auch das Salz in den Nebel.</p>
+    <ol>
+      <li><strong>Einfüllen:</strong> Lösung in den Behälter geben.</li>
+      <li><strong>Einschalten:</strong> Mundstück aufsetzen und Gerät starten.</li>
+      <li><strong>Inhalieren:</strong> Ruhig und gleichmäßig atmen.</li>
+      <li><strong>Reinigen:</strong> Nach jeder Anwendung laut Gebrauchsanweisung säubern.</li>
+    </ol>
+    <h2>Technische Daten</h2>
+    <dl id="daten"></dl>
+    <h2>Video</h2>
+    <video id="video" controls preload="metadata" hidden></video>
+    <p id="videoHinweis" class="box">Das Produktvideo folgt in Kürze.</p>
+    <p class="box">Bitte lesen Sie vor der Anwendung die Gebrauchsanweisung. Fragen Sie bei Beschwerden oder Vorerkrankungen Ihre Ärztin, Ihren Arzt oder die Apotheke.</p>
+  </section>
+
+  <section id="fragen" class="view">
+    <h1>Ihre Frage</h1>
+    <form data-betreff="Frage zum Produkt">
+      <label>Name <input name="Name" required autocomplete="name"></label>
+      <label>E-Mail <input name="E-Mail" type="email" required autocomplete="email"></label>
+      <label>Frage <textarea name="Frage" rows="5" required></textarea></label>
+      <label class="check"><input type="checkbox" required> Ich bin mit der Verarbeitung meiner Angaben zur Beantwortung einverstanden.</label>
+      <button class="btn">Frage senden</button>
+      <p class="status" role="status"></p>
+    </form>
+  </section>
+
+  <section id="bestellen" class="view">
+    <h1>Bestellen</h1>
+    <p><span data-name>NebuMed</span>: <strong id="preis">Preis auf Anfrage</strong> pro Stück, zzgl. Versand</p>
+    <form data-betreff="Bestellanfrage">
+      <label>Anzahl <input id="anzahl" name="Anzahl" type="number" min="1" max="10" value="1" required></label>
+      <p>Warenwert: <strong id="summe">auf Anfrage</strong></p>
+      <label>Vor- und Nachname <input name="Name" required autocomplete="name"></label>
+      <label>E-Mail <input name="E-Mail" type="email" required autocomplete="email"></label>
+      <label>Straße und Hausnummer <input name="Straße" required autocomplete="street-address"></label>
+      <label>PLZ <input name="PLZ" required pattern="[0-9]{4,5}" autocomplete="postal-code"></label>
+      <label>Ort <input name="Ort" required autocomplete="address-level2"></label>
+      <label class="check"><input type="checkbox" required> Ich bin mit der Verarbeitung meiner Angaben zur Bearbeitung einverstanden.</label>
+      <button class="btn">Bestellanfrage senden</button>
+      <p class="status" role="status"></p>
+    </form>
+  </section>
+
+  <section id="impressum" class="view">
+    <h1>Impressum</h1>
+    <h2>Angaben gemäß § 5 DDG</h2>
+    <p id="anschrift">[Firmenname]<br>[Straße Nr.]<br>[PLZ Ort]</p>
+    <h2>Kontakt</h2>
+    <p>Telefon: <span id="telefon">[Telefon]</span><br>E-Mail: <span id="email">[E-Mail]</span></p>
+    <h2>Vertretung und Register</h2>
+    <p id="register">[Vertretungsberechtigte Person, Registergericht, Registernummer, USt-IdNr.]</p>
+  </section>
+</main>
+<footer><a href="#impressum">Impressum</a></footer>
+<script src="script.js"></script>
+</body>
+</html>

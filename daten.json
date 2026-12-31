@@ -1,0 +1,20 @@
+{
+  "produkt": {
+    "name": "NebuMed",
+    "preis": 0,
+    "video": "video.mp4",
+    "technischeDaten": {
+      "Lösung": "[z. B. 0,9 % NaCl]",
+      "Tröpfchengröße": "[Wert in µm]",
+      "Füllmenge": "[Wert in ml]",
+      "Stromversorgung": "[Netzteil / Akku]"
+    }
+  },
+  "firma": {
+    "anschrift": ["[Firmenname]", "[Straße Nr.]", "[PLZ Ort]"],
+    "telefon": "[Telefon]",
+    "email": "[E-Mail]",
+    "register": "[Vertretungsberechtigte Person, Registergericht, Registernummer, USt-IdNr.]"
+  },
+  "formularZiel": ""
+}
